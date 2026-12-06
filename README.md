@@ -37,6 +37,8 @@ Currently open to full-stack developer roles and missions via Malt or Upwork.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat&logo=pwa&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat&logo=webrtc&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Lighthouse](https://img.shields.io/badge/Performance_Optimization-Lighthouse-F44B21?style=flat&logo=googlechrome&logoColor=white)
 
@@ -51,6 +53,11 @@ Currently open to full-stack developer roles and missions via Malt or Upwork.
 **Underrated** - Sorare Football Card Analytics: [underrated.live](https://underrated.live)
 - Real-time live auction data via authenticated Sorare GraphQL API
 - Live auction countdown timers, FPL stats integration and AI-powered market analyst
+
+**Penalty Shootout** - Football game for browser and phone: [penaltyshootout-game.vercel.app](https://penaltyshootout-game.vercel.app)
+- Six modes: vs Computer, survival, World Cup, online against a friend (peer-to-peer WebRTC, no account), pass-the-phone and practice
+- Canvas 2D game loop, synthesised sound, installable offline PWA, unit-tested game rules
+- Built with React, TypeScript and Vite; AI-assisted development, directed and tested by me
 
 **Side-B** - Le Wagon final group project: [side-b.app](https://www.side-b.app)
 - Vinyl collector web app built with Ruby on Rails  
