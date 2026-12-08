@@ -55,7 +55,7 @@ Currently open to full-stack developer roles and missions via Malt or Upwork.
 - Live auction countdown timers, FPL stats integration and AI-powered market analyst
 
 **Penalty Shootout** - Football game for browser and phone: [penaltyshootout-game.vercel.app](https://penaltyshootout-game.vercel.app)
-- Six modes: vs Computer, survival, World Cup, online against a friend (peer-to-peer WebRTC, no account), pass-the-phone and practice
+- Six modes: vs Computer, survival, World Cup, online against a friend (peer-to-peer WebRTC), pass-the-phone and practice
 - Canvas 2D game loop, synthesised sound, installable offline PWA, unit-tested game rules
 - Built with React, TypeScript and Vite; AI-assisted development, directed and tested by me
 
