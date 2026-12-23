@@ -1,5 +1,5 @@
 ## Vitor de Castro
-Full-stack developer using Ruby on Rails and Next.js with a background in business and hospitality. I enjoy building web apps and continuously improving my skills.
+Full-stack developer (Ruby on Rails, Next.js, React, TypeScript) with a background in business and hospitality. I enjoy building web apps and continuously improving my skills.
 
 Currently open to full-stack developer roles and missions via Malt or Upwork
 
